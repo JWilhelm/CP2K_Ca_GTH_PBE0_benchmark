@@ -26,7 +26,7 @@ In every comparison of the second figure and of `table_basis_set_limit.csv` (sam
 
 ## Old and new basis sets
 
-Folder `crystals/basis_sets_old_and_new`, table `table_basis_sets_old_and_new.csv`: five crystals (CaO, CaS, CaSe, CaF₂, CaTiO₃), PBE and PBE0, lattice constants from five volumes and band gaps. Only the pseudopotential and the basis set of Ca change; CaTiO₃ uses the Ti pseudopotential and Ti basis sets of https://github.com/cp2k/cp2k/pull/7467 (before the optimisation of its exponents). Mean absolute error of the PBE0 lattice constants in mÅ:
+Folder `crystals/basis_sets_old_and_new`, table `table_basis_sets_old_and_new.csv`: five crystals (CaO, CaS, CaSe, CaF₂, CaTiO₃), PBE and PBE0, lattice constants from five volumes and band gaps. Only the pseudopotential and the basis set of Ca change; CaTiO₃ uses the Ti pseudopotential and Ti basis sets of https://github.com/cp2k/cp2k/pull/7467 (exception: the DZVP rows use a new contraction of the Ti set that is not in that pull request). Mean absolute error of the PBE0 lattice constants in mÅ:
 
 | Ca basis set | old potential, old set | new potential, old set | new potential, optimised set | set in the pull request |
 |---|---|---|---|---|
