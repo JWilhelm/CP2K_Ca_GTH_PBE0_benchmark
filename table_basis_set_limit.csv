@@ -1,0 +1,91 @@
+crystal,functional,quantity,Ca potential,value,all-electron,error,basis set of the pseudopotential calculation
+CaO,PBE,band gap (eV),GTH-PBE0,3.916,3.657,+259 meV,large
+CaO,PBE,band gap (eV),GTH-PBE,3.671,3.657,+14 meV,large
+CaO,PBE,band gap (eV),GTH-PBE0-new,3.657,3.657,+1 meV,large
+CaO,PBE0,band gap (eV),GTH-PBE0,6.339,6.068,+271 meV,large
+CaO,PBE0,band gap (eV),GTH-PBE,6.080,6.068,+11 meV,large
+CaO,PBE0,band gap (eV),GTH-PBE0-new,6.062,6.068,-6 meV,large
+CaO,PBE,lattice constant (Å),GTH-PBE0,4.8619,4.8308,+31.1 mÅ (+0.64 %),large
+CaO,PBE,lattice constant (Å),GTH-PBE,4.8276,4.8308,-3.2 mÅ (-0.07 %),large
+CaO,PBE,lattice constant (Å),GTH-PBE0-new,4.8365,4.8308,+5.7 mÅ (+0.12 %),large
+CaO,PBE0,lattice constant (Å),GTH-PBE0,4.8247,4.7942,+30.5 mÅ (+0.64 %),large
+CaO,PBE0,lattice constant (Å),GTH-PBE,4.7948,4.7942,+0.6 mÅ (+0.01 %),large
+CaO,PBE0,lattice constant (Å),GTH-PBE0-new,4.7999,4.7942,+5.6 mÅ (+0.12 %),large
+CaS,PBE,band gap (eV),GTH-PBE0,2.541,2.381,+160 meV,large
+CaS,PBE,band gap (eV),GTH-PBE,2.374,2.381,-6 meV,large
+CaS,PBE,band gap (eV),GTH-PBE0-new,2.366,2.381,-14 meV,large
+CaS,PBE0,band gap (eV),GTH-PBE0,4.309,4.142,+167 meV,large
+CaS,PBE0,band gap (eV),GTH-PBE,4.140,4.142,-1 meV,large
+CaS,PBE0,band gap (eV),GTH-PBE0-new,4.129,4.142,-13 meV,large
+CaS,PBE,lattice constant (Å),GTH-PBE0,5.7436,5.7151,+28.5 mÅ (+0.50 %),large
+CaS,PBE,lattice constant (Å),GTH-PBE,5.7073,5.7151,-7.8 mÅ (-0.14 %),large
+CaS,PBE,lattice constant (Å),GTH-PBE0-new,5.7163,5.7151,+1.2 mÅ (+0.02 %),large
+CaS,PBE0,lattice constant (Å),GTH-PBE0,5.7229,5.6964,+26.6 mÅ (+0.47 %),large
+CaS,PBE0,lattice constant (Å),GTH-PBE,5.6891,5.6964,-7.3 mÅ (-0.13 %),large
+CaS,PBE0,lattice constant (Å),GTH-PBE0-new,5.6976,5.6964,+1.3 mÅ (+0.02 %),large
+CaSe,PBE,band gap (eV),GTH-PBE0,2.219,2.037,+182 meV,large
+CaSe,PBE,band gap (eV),GTH-PBE,2.059,2.037,+23 meV,large
+CaSe,PBE,band gap (eV),GTH-PBE0-new,2.052,2.037,+15 meV,large
+CaSe,PBE0,band gap (eV),GTH-PBE0,3.830,3.670,+161 meV,large
+CaSe,PBE0,band gap (eV),GTH-PBE,3.671,3.670,+1 meV,large
+CaSe,PBE0,band gap (eV),GTH-PBE0-new,3.661,3.670,-9 meV,large
+CaSe,PBE,lattice constant (Å),GTH-PBE0,5.9844,5.9622,+22.1 mÅ (+0.37 %),large
+CaSe,PBE,lattice constant (Å),GTH-PBE,5.9471,5.9622,-15.2 mÅ (-0.25 %),large
+CaSe,PBE,lattice constant (Å),GTH-PBE0-new,5.9560,5.9622,-6.3 mÅ (-0.11 %),large
+CaSe,PBE0,lattice constant (Å),GTH-PBE0,5.9643,5.9416,+22.7 mÅ (+0.38 %),large
+CaSe,PBE0,lattice constant (Å),GTH-PBE,5.9299,5.9416,-11.7 mÅ (-0.20 %),large
+CaSe,PBE0,lattice constant (Å),GTH-PBE0-new,5.9383,5.9416,-3.3 mÅ (-0.06 %),large
+CaF2,PBE,band gap (eV),GTH-PBE0,7.259,7.291,-32 meV,large
+CaF2,PBE,band gap (eV),GTH-PBE,7.316,7.291,+25 meV,large
+CaF2,PBE,band gap (eV),GTH-PBE0-new,7.313,7.291,+21 meV,large
+CaF2,PBE0,band gap (eV),GTH-PBE0,10.092,10.130,-37 meV,large
+CaF2,PBE0,band gap (eV),GTH-PBE,10.136,10.130,+7 meV,large
+CaF2,PBE0,band gap (eV),GTH-PBE0-new,10.135,10.130,+5 meV,large
+CaF2,PBE,lattice constant (Å),GTH-PBE0,5.5395,5.5119,+27.6 mÅ (+0.50 %),large
+CaF2,PBE,lattice constant (Å),GTH-PBE,5.5086,5.5119,-3.3 mÅ (-0.06 %),large
+CaF2,PBE,lattice constant (Å),GTH-PBE0-new,5.5161,5.5119,+4.2 mÅ (+0.08 %),large
+CaF2,PBE0,lattice constant (Å),GTH-PBE0,5.4904,5.4632,+27.2 mÅ (+0.50 %),large
+CaF2,PBE0,lattice constant (Å),GTH-PBE,5.4607,5.4632,-2.5 mÅ (-0.05 %),large
+CaF2,PBE0,lattice constant (Å),GTH-PBE0-new,5.4703,5.4632,+7.0 mÅ (+0.13 %),large
+CaTiO3,PBE,band gap (eV),GTH-PBE0,1.966,1.917,+49 meV,large
+CaTiO3,PBE,band gap (eV),GTH-PBE,1.948,1.917,+31 meV,large
+CaTiO3,PBE,band gap (eV),GTH-PBE0-new,1.948,1.917,+31 meV,large
+CaTiO3,PBE0,band gap (eV),GTH-PBE0,4.195,4.168,+27 meV,large
+CaTiO3,PBE0,band gap (eV),GTH-PBE,4.174,4.168,+6 meV,large
+CaTiO3,PBE0,band gap (eV),GTH-PBE0-new,4.174,4.168,+6 meV,large
+CaTiO3,PBE,lattice constant (Å),GTH-PBE0,3.9096,3.8840,+25.6 mÅ (+0.66 %),large
+CaTiO3,PBE,lattice constant (Å),GTH-PBE,3.9043,3.8840,+20.4 mÅ (+0.53 %),large
+CaTiO3,PBE,lattice constant (Å),GTH-PBE0-new,3.9055,3.8840,+21.5 mÅ (+0.55 %),large
+CaTiO3,PBE0,lattice constant (Å),GTH-PBE0,3.8676,3.8414,+26.2 mÅ (+0.68 %),large
+CaTiO3,PBE0,lattice constant (Å),GTH-PBE,3.8628,3.8414,+21.4 mÅ (+0.56 %),large
+CaTiO3,PBE0,lattice constant (Å),GTH-PBE0-new,3.8637,3.8414,+22.4 mÅ (+0.58 %),large
+CaO,PBE,lattice constant (Å),GTH-PBE0,4.8714,4.8308,+40.6 mÅ (+0.84 %),TZV2P-MOLOPT-PBE0-GTH
+CaO,PBE,lattice constant (Å),GTH-PBE0-new,4.8331,4.8308,+2.3 mÅ (+0.05 %),TZV2P-MOLOPT-PBE0-GTH
+CaO,PBE,lattice constant (Å),GTH-PBE0,4.8697,4.8308,+38.9 mÅ (+0.81 %),aug-TZVP-MOLOPT-GTH tier 1
+CaO,PBE,lattice constant (Å),GTH-PBE0-new,4.8273,4.8308,-3.5 mÅ (-0.07 %),aug-TZVP-MOLOPT-GTH tier 1
+CaS,PBE,lattice constant (Å),GTH-PBE0,5.7542,5.7151,+39.1 mÅ (+0.68 %),TZV2P-MOLOPT-PBE0-GTH
+CaS,PBE,lattice constant (Å),GTH-PBE0-new,5.7185,5.7151,+3.4 mÅ (+0.06 %),TZV2P-MOLOPT-PBE0-GTH
+CaS,PBE,lattice constant (Å),GTH-PBE0,5.7496,5.7151,+34.5 mÅ (+0.60 %),aug-TZVP-MOLOPT-GTH tier 1
+CaS,PBE,lattice constant (Å),GTH-PBE0-new,5.7014,5.7151,-13.7 mÅ (-0.24 %),aug-TZVP-MOLOPT-GTH tier 1
+CaSe,PBE,lattice constant (Å),GTH-PBE0,5.9938,5.9622,+31.5 mÅ (+0.53 %),TZV2P-MOLOPT-PBE0-GTH
+CaSe,PBE,lattice constant (Å),GTH-PBE0-new,5.9571,5.9622,-5.1 mÅ (-0.09 %),TZV2P-MOLOPT-PBE0-GTH
+CaSe,PBE,lattice constant (Å),GTH-PBE0,5.9903,5.9622,+28.0 mÅ (+0.47 %),aug-TZVP-MOLOPT-GTH tier 1
+CaSe,PBE,lattice constant (Å),GTH-PBE0-new,5.9369,5.9622,-25.4 mÅ (-0.43 %),aug-TZVP-MOLOPT-GTH tier 1
+CaF2,PBE,lattice constant (Å),GTH-PBE0,5.5538,5.5119,+41.9 mÅ (+0.76 %),TZV2P-MOLOPT-PBE0-GTH
+CaF2,PBE,lattice constant (Å),GTH-PBE0-new,5.5219,5.5119,+10.0 mÅ (+0.18 %),TZV2P-MOLOPT-PBE0-GTH
+CaF2,PBE,lattice constant (Å),GTH-PBE0,5.5489,5.5119,+37.0 mÅ (+0.67 %),aug-TZVP-MOLOPT-GTH tier 1
+CaF2,PBE,lattice constant (Å),GTH-PBE0-new,5.5113,5.5119,-0.6 mÅ (-0.01 %),aug-TZVP-MOLOPT-GTH tier 1
+CaTiO3,PBE,lattice constant (Å),GTH-PBE0,3.9126,3.8840,+28.6 mÅ (+0.74 %),TZV2P-MOLOPT-PBE0-GTH
+CaTiO3,PBE,lattice constant (Å),GTH-PBE0-new,3.9070,3.8840,+23.1 mÅ (+0.59 %),TZV2P-MOLOPT-PBE0-GTH
+CaTiO3,PBE,lattice constant (Å),GTH-PBE0,3.8792,3.8840,-4.7 mÅ (-0.12 %),aug-TZVP-MOLOPT-GTH tier 1
+CaTiO3,PBE,lattice constant (Å),GTH-PBE0-new,3.8714,3.8840,-12.5 mÅ (-0.32 %),aug-TZVP-MOLOPT-GTH tier 1
+CaO,PBE0,band gap (eV),GTH-PBE0,6.321,6.068,+253 meV,TZV2P-MOLOPT-PBE0-GTH
+CaO,PBE0,band gap (eV),GTH-PBE0-new,6.115,6.068,+47 meV,TZV2P-MOLOPT-PBE0-GTH
+CaO,PBE0,band gap (eV),GTH-PBE0,6.388,6.068,+319 meV,aug-TZVP-MOLOPT-GTH tier 1
+CaO,PBE0,band gap (eV),GTH-PBE0-new,6.330,6.068,+262 meV,aug-TZVP-MOLOPT-GTH tier 1
+CaS,PBE0,band gap (eV),GTH-PBE0,4.298,4.142,+156 meV,TZV2P-MOLOPT-PBE0-GTH
+CaS,PBE0,band gap (eV),GTH-PBE0-new,4.120,4.142,-22 meV,TZV2P-MOLOPT-PBE0-GTH
+CaS,PBE0,band gap (eV),GTH-PBE0,4.330,4.142,+188 meV,aug-TZVP-MOLOPT-GTH tier 1
+CaS,PBE0,band gap (eV),GTH-PBE0-new,4.239,4.142,+97 meV,aug-TZVP-MOLOPT-GTH tier 1
+CaSe,PBE0,band gap (eV),GTH-PBE0,3.837,3.670,+167 meV,aug-TZVP-MOLOPT-GTH tier 1
+CaSe,PBE0,band gap (eV),GTH-PBE0-new,3.795,3.670,+125 meV,aug-TZVP-MOLOPT-GTH tier 1
