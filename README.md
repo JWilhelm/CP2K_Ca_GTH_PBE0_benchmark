@@ -60,8 +60,7 @@ An earlier attempt calculated the molecules with CP2K, GTH potentials on all ato
 ## What was not tested or could not be used
 
 - TiO, the eleventh molecule, has no evaluated bond length: the SCF changes between electronic states along the distance scan, also in the all-electron calculations. Its energies are in `molecules/energies`.
-- The first all-electron PBE0 energies of CaTiO₃ did not lie on a smooth curve, because the integration grid of the RI-RS exchange was too coarse for the core electrons. All PBE0 lattice constants in `table_basis_set_limit.csv` therefore use all-electron calculations with a finer grid (`EPS_FILTER 1.0E-12` in `&HF &RI_RS`). The all-electron PBE0 band gaps of CaO, CaS and CaF₂ change by at most 0.5 meV with this setting. The all-electron PBE0 lattice constant of TiO₂ rutile was not calculated.
-- The outputs of two all-electron PBE0 calculations of CaS (0.97 and 1.03 times the starting lattice constant) are being repeated and will be added; two jobs had written into the same file. The energies of both jobs agree.
+- The first all-electron PBE0 energies of CaTiO₃ did not lie on a smooth curve, because the integration grid of the RI-RS exchange was too coarse for the core electrons. All PBE0 lattice constants in `table_basis_set_limit.csv` therefore use all-electron calculations with a finer grid (`EPS_FILTER 1.0E-12` in `&HF &RI_RS`). The all-electron PBE0 band gaps of CaO, CaS, CaSe and CaF₂ change by at most 0.5 meV with this setting. The all-electron PBE0 lattice constant of TiO₂ rutile was not calculated.
 - The all-electron basis sets of the crystals (`QZ-AE-RADII`, `QZ-DIFFUSE`) belong to a manuscript in preparation and are not included; the outputs do not print their exponents and coefficients.
 - The element test uses PBE, because the all-electron reference curves used here are for PBE.
 
